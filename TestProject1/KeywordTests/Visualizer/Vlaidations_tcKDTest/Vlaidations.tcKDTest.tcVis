@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{42D2222C-ACA2-405F-8E67-05D5C42EB839}" version="2">
+	<data key="{CD095E82-C61B-4C24-BB52-D69CA182D917}">
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="2" kind="0" dateTime="45895.6293287037" objectName="Aliases.browser.pageGoogle.formAiMode.textareaSearch" objectLeft="218" objectTop="282" objectRight="614" objectBottom="327" clickPointX="305" clickPointY="309" imageFileName="tcvi437127109250042.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="3" kind="0" dateTime="45895.6293634259" objectName="Aliases.browser.pageGoogle.panel" objectLeft="8" objectTop="175" objectRight="945" objectBottom="258" clickPointX="151" clickPointY="229" imageFileName="tcvi437130453250045.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="5" kind="0" dateTime="45895.63" objectName="Aliases.browser.pageGoogle.panel" objectLeft="8" objectTop="175" objectRight="960" objectBottom="258" clickPointX="221" clickPointY="188" imageFileName="tcvi437185578250049.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="6" kind="0" dateTime="45895.6300347222" objectName="Aliases.browser.pageGoogle.panel2" objectLeft="8" objectTop="425" objectRight="960" objectBottom="568" clickPointX="159" clickPointY="447" imageFileName="tcvi4371880312500411.png" storageFileName="" needUpdate="False" rectColor="255" />
+	</data>
+</Root>

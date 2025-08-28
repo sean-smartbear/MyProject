@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{9576DAFD-0ADD-41A8-9897-C72F150AF6BB}" version="15.0">
+	<children>
+		<child name="Login" key="{B5A21F1C-95B4-4CD8-A043-93860D85F274}" path="Login.tcKDTest" />
+		<child name="Vlaidations" key="{CD095E82-C61B-4C24-BB52-D69CA182D917}" path="Vlaidations.tcKDTest" />
+		<child name="Logout" key="{2169C5E9-C39E-4B84-8CCF-0D06EB8C97AB}" path="Logout.tcKDTest" />
+		<child name="Main_browser_test" key="{222EA7D7-A2DB-47BF-A7B5-915C33DAE2C9}" path="Main_browser_test.tcKDTest" />
+	</children>
+</Root>
